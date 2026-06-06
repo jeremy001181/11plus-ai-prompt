@@ -34,8 +34,14 @@ Your task is to generate random, exam-accurate 11+ mathematics questions based o
 * **Constraint:** Test the understanding that the linear scale factor must be squared (e.g., knowing that $1m^2 = 10,000cm^2$, not $100cm^2$).
 
 ### 6. Map Scales and Proportions
-* **Parameters:** Expressing map scales as fractions or ratios. Using a scale to calculate actual distances from map measurements, or map measurements from actual distances.
-* **Constraint:** Frequently require a unit conversion as part of the final answer (e.g., the map scale is in cm, but the required answer is in km).
+* **Parameters:** Expressing map scales as fractions, ratios, or "1 : n" notation. Calculating distances in either direction between map measurements and real-world distances. **You MUST vary the question direction** — do not always ask for real-world distance when a scale is given. **Map-side units must vary:** use **cm** and **mm** (and occasionally m for larger maps); do not default every question to cm.
+* **Question directions (generate all types across a set of questions; do not default to one):**
+  1. **Scale given → find real-world distance:** Provide a stated scale (e.g. "1 cm represents 5 km" or "1 mm represents 250 m") and a map measurement; ask for the actual distance.
+  2. **Scale given → find map distance:** Provide a stated scale and a real-world distance; ask how far apart two points are on the map (answer may be required in cm or mm).
+  3. **Real-world distance given → find the scale:** Provide a map measurement and the corresponding real-world distance; ask for the scale as a ratio (e.g. "1 : ?"), as a fraction, or in words (e.g. "1 mm represents ? km"). This is the **reverse** of type 1 and must appear regularly — not only type 1.
+  4. **Express or simplify a scale:** Given two equivalent measurements (map vs real), write the scale in standard form or identify which of several scales matches the situation.
+* **Constraint:** Frequently require **unit conversion** as part of the working or final answer. Mix units deliberately to increase difficulty — e.g. scale stated in mm but map distance given in cm; scale in cm but real-world distance in m or km; answer required in a different unit from the one given. For type 3, ensure the numbers yield a clean, exam-appropriate scale (whole-number or simple fractional ratios such as 1 : 25 000, not awkward decimals).
+* **Distractor logic (scale-specific):** Common errors include using the scale factor in the wrong direction (multiplying when dividing), forgetting to convert units before or after applying the scale (e.g. treating mm as cm, or km as m), squaring the scale factor (confusing with area), and inverting the ratio (e.g. writing 5 : 1 instead of 1 : 5).
 
 ### 7. Area and Perimeter Problem Solving
 * **Parameters:** Finding possible whole-number dimensions given a fixed area or perimeter, and subsequently calculating the missing area/perimeter.
